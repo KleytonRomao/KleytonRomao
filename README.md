@@ -4,7 +4,7 @@ Desenvolvedor backend com foco em C, C++, e Python. Busco construir sistemas rob
 
 ## 🚀 Minhas Tecnologias:
 
-- Backend: C, C++, Python
+- Backend: C, Python
 - Versionamento: Git, GitHub
 
 ## 📈 Minhas Estatísticas:
