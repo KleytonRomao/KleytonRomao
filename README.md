@@ -1,12 +1,12 @@
-# Olá 👋, eu sou Kleyton
+# Kleyton Romão
 
-Desenvolvedor backend com foco em C, C++, e Python. Busco construir sistemas robustos e escaláveis. Atualmente trabalhando em projetos open-source e aprendendo novas tecnologias.
+Backend developer working with **C**, **C++**, and **Python** — building practical tools, automation scripts, and lightweight systems.
 
-## 🚀 Minhas Tecnologias:
+- 🔧 **Core:** C · C++ · Python
+- ⚙️ **Workflow:** Linux CLI · Git · GitHub
+- 📦 **Focus:** System utilities, automation, open-source
 
-- Backend: C, Python
-- Versionamento: Git, GitHub
+---
 
-## 📈 Minhas Estatísticas:
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=KleytonRomao&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KleytonRomao&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KleytonRomao&layout=compact&theme=dark&hide_border=true)
